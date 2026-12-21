@@ -1,0 +1,13 @@
+diff --git a/src/Lawn/Widget/ChallengeScreen.cpp b/src/Lawn/Widget/ChallengeScreen.cpp
+index 0c22410..6c106c0 100644
+--- a/src/Lawn/Widget/ChallengeScreen.cpp
++++ b/src/Lawn/Widget/ChallengeScreen.cpp
+@@ -122,7 +122,7 @@ ChallengeScreen::ChallengeScreen(LawnApp* theApp, ChallengePage thePage)
+ 	mUnlockState = UNLOCK_OFF;
+ 	mUnlockChallengeIndex = -1;
+ 	mUnlockStateCounter = 0;
+-	mLimboPageUnlocked = false;
++	mLimboPageUnlocked = true;
+ 	mClickCount = 0;
+ 	mLastClickUpdateCnt = 0;
+ 	mResourceGroups.Acquire("DelayLoad_ChallengeScreen");
