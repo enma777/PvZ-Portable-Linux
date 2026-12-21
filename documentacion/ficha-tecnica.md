@@ -2,7 +2,7 @@
 
 ## Información general
 
-**Autor:** [Tu nombre o alias]  
+**Autor:** [enma777]  
 **Tipo de proyecto:** Modificación de software existente  
 **Estado:** Funcionando  
 **Sistema operativo:** Linux Mint 22.3 Cinnamon
